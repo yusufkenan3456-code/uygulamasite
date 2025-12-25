@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Adana Vize</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="projects.html">Projelerim (Lezzetler)</a>
+        <a href="about.html">Hakkımda</a>
+        <a href="contact.html">İletişim</a>
+    </nav>
+
+    <div class="container">
+        <h1>Adana Vize Başvuru Merkezi (İletişim)</h1>
+        <p>Adana'ya giriş yapmak için lütfen aşağıdaki formu doldurunuz.</p>
+        
+        <div class="contact-form">
+            <form onsubmit="basvuruYap(event)">
+                <div class="form-group">
+                    <label>İsim:</label>
+                    <input type="text" required placeholder="Adınız">
+                </div>
+                <div class="form-group">
+                    <label>Soyisim:</label>
+                    <input type="text" required placeholder="Soyadınız">
+                </div>
+                <div class="form-group">
+                    <label>TC Kimlik No:</label>
+                    <input type="number" required placeholder="11 haneli kimlik no">
+                </div>
+                <div class="form-group">
+                    <label>Nüfusa Kayıtlı Olduğunuz İl:</label>
+                    <input type="text" required placeholder="Örn: Ankara">
+                </div>
+                
+                <div class="form-group">
+                    <label>Acı yiyebilir misiniz?</label>
+                    <select>
+                        <option>Evet, bayılırım</option>
+                        <option>Az biraz</option>
+                        <option>Hayır (Vize Red Sebebi)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Güneşe ateş eder misiniz?</label>
+                    <select>
+                        <option>Sıcak olursa neden olmasın</option>
+                        <option>Hayır</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-purple">Gönder</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
